@@ -4,7 +4,7 @@ export default function HomePage() {
     { name: "Home", href: "#home" },
     { name: "Why Choose", href: "#why" },
     { name: "Bonus", href: "#bonus" },
-    { name: "Bonuses", href: "#bonuses" },
+    { name: "Collections", href: "#collect" },
     { name: "Contact", href: "#contact" },
 
   ];
@@ -155,16 +155,19 @@ const badges = [
         title: "Join the Fun",
         desc: "Play exciting real-time multiplayer games with smooth gameplay and premium rewards.",
         button: "Join Now",
+          url:"https://indno1.com?popup=login",
       },
       {
         title: "Pros and Cons",
         desc: "Compete with skilled players, unlock achievements, and enjoy advanced gaming features.",
         button: "Explore",
+        url:"https://indno1.com/?popup=promotions",
       },
       {
         title: "App Download",
         desc: "Download the mobile app for seamless gaming experience across all devices.",
         button: "Download",
+          url:"https://indno1.com/?popup=download",
       },
     ];
 
@@ -206,7 +209,7 @@ const badges = [
       </header>
 
       {/* HERO */}
-      <section className="bg-[#040d08] py-20">
+      <section id="home" className="bg-[#040d08] py-20">
         <div className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-2 lg:items-center">
           {/* LEFT */}
           <div>
@@ -228,13 +231,24 @@ const badges = [
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
+               <a
+            href="https://indno1.com?popup=login"             
+            title="24KWINNER Start Winning"
+             rel="noopener noreferrer"  
+          >
               <button className="rounded-full bg-amber-400 px-8 py-4 font-semibold text-black transition-all duration-300 hover:scale-105 hover:bg-amber-300">
                 Start Winning
-              </button>
+              </button></a>
 
+
+<a
+            href="https://indno1.com/?popup=download"             
+            title="24KWINNER App Download"
+             rel="noopener noreferrer"  
+          >
               <button className="rounded-full border border-emerald-500/30 bg-transparent px-8 py-4 font-semibold text-white transition-all duration-300 hover:border-emerald-400 hover:bg-emerald-500/10">
                 Download App
-              </button>
+              </button></a>
             </div>
           </div>
 
@@ -265,7 +279,7 @@ const badges = [
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
 
       {/* CONTENT */}
-      <div className="absolute bottom-10 left-10 right-10">
+      <div id="contact" className="absolute bottom-10 left-10 right-10">
         <div className="mb-5 inline-flex items-center gap-3 rounded-full border border-amber-400/20 bg-black/30 px-5 py-3 backdrop-blur-md">
           <span className="text-2xl">🎰</span>
 
@@ -347,9 +361,15 @@ const badges = [
           </p>
 
           {/* BUTTON */}
+          <a
+          href={item.url}
+          title={item.title}
+          rel="noopener noreferrer"
+          >
           <button className="mt-8 rounded-full border border-amber-400/40 bg-white/5 px-6 py-3 text-sm font-semibold text-white backdrop-blur-xl transition-all duration-300 hover:bg-amber-400 hover:text-black">
             {item.button}
           </button>
+          </a>
         </div>
       </div>
     ))}
@@ -449,7 +469,7 @@ const badges = [
 </section>
 
       {/* GAMES */}
-      <section className="bg-[#040d08] py-20">
+      <section id="collect" className="bg-[#040d08] py-20">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-14 flex flex-wrap items-center justify-between gap-6">
             <div>
@@ -517,7 +537,7 @@ const badges = [
       </section>
 
       {/* PROMO + FAQ */}
-      <section className="bg-black py-20">
+      <section id="why" className="bg-black py-20">
         <div className="mx-auto max-w-7xl px-6">
           {/* PROMOS */}
           <div className="mb-20 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
